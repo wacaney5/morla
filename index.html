@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MORLA | Fine Dining Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Raleway:wght@300;400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+   
+    <div class="loader" id="loader">
+        <div class="loader-text">MORLA</div>
+    </div>
+
+    
+    <nav id="navbar">
+        <a href="#" class="nav-logo">MORLA</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about" onclick="closeMenu()">About</a></li>
+            <li><a href="#menu" onclick="closeMenu()">Menu</a></li>
+            <li><a href="#gallery" onclick="closeMenu()">Gallery</a></li>
+            <li><a href="#testimonials" onclick="closeMenu()">Reviews</a></li>
+            <li><a href="#info" onclick="closeMenu()">Contact</a></li>
+            <li><a href="#reservation" class="nav-reserve-btn" onclick="closeMenu()">Reservations</a></li>
+        </ul>
+        <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle-top">A Culinary Journey</p>
+            <h1 class="hero-title">MORLA</h1>
+            <div class="hero-divider"></div>
+            <p class="hero-tagline">Where every dish tells a story of passion and artistry</p>
+            <a href="#reservation" class="hero-cta">Reserve Your Table</a>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <section class="about" id="about">
+        <div class="about-grid">
+            <div class="about-image reveal">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="MORLA Interior">
+            </div>
+            <div class="about-text reveal">
+                <p class="section-label" style="text-align:left;">Our Story</p>
+                <h3>An Experience Beyond Dining</h3>
+                <p>
+                    Nestled in the heart of the city, MORLA is more than a restaurant — it is an experience that engages all senses. Our philosophy blends contemporary culinary techniques with time-honored traditions, creating dishes that are both innovative and deeply rooted in flavor.
+                </p>
+                <p>
+                    Every ingredient is carefully sourced, every plate thoughtfully composed, and every moment designed to linger in your memory long after the last bite.
+                </p>
+                <p class="about-signature">— Chef's Table, Est. 2020</p>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="menu" id="menu">
+        <p class="section-label reveal">Curated Selections</p>
+        <h2 class="section-title reveal">Our Menu</h2>
+        <div class="section-divider reveal"></div>
+
+        <div class="menu-tabs reveal">
+            <button class="menu-tab active" onclick="switchTab('starters')">Starters</button>
+            <button class="menu-tab" onclick="switchTab('mains')">Main Course</button>
+            <button class="menu-tab" onclick="switchTab('desserts')">Desserts</button>
+            <button class="menu-tab" onclick="switchTab('cocktails')">Cocktails</button>
+        </div>
+
+        <div class="menu-content reveal">
+            <!-- Starters -->
+            <div class="menu-panel active" id="starters">
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Tuna Tartare</div>
+                        <div class="menu-item-desc">Yellowfin tuna, avocado mousse, sesame tuile, ponzu dressing</div>
+                    </div>
+                    <div class="menu-item-price">$22</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Burrata Caprese</div>
+                        <div class="menu-item-desc">Heirloom tomatoes, fresh burrata, basil oil, aged balsamic reduction</div>
+                    </div>
+                    <div class="menu-item-price">$19</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Lobster Bisque</div>
+                        <div class="menu-item-desc">Maine lobster, cognac cream, chive oil, micro herbs</div>
+                    </div>
+                    <div class="menu-item-price">$18</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Wagyu Beef Carpaccio</div>
+                        <div class="menu-item-desc">Thinly sliced A5 wagyu, truffle aioli, arugula, parmesan shavings</div>
+                    </div>
+                    <div class="menu-item-price">$26</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Seared Scallops</div>
+                        <div class="menu-item-desc">Pan-seared diver scallops, cauliflower purée, brown butter, capers</div>
+                    </div>
+                    <div class="menu-item-price">$24</div>
+                </div>
+            </div>
+
+            
+            <div class="menu-panel" id="mains">
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Pan-Seared Branzino</div>
+                        <div class="menu-item-desc">Mediterranean sea bass, green sauce, corn succotash, citrus garnish</div>
+                    </div>
+                    <div class="menu-item-price">$42</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Filet Mignon</div>
+                        <div class="menu-item-desc">8oz center-cut tenderloin, truffle mashed potatoes, red wine jus, asparagus</div>
+                    </div>
+                    <div class="menu-item-price">$56</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Herb-Crusted Rack of Lamb</div>
+                        <div class="menu-item-desc">New Zealand lamb, rosemary demi-glace, roasted root vegetables</div>
+                    </div>
+                    <div class="menu-item-price">$52</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Wild Mushroom Risotto</div>
+                        <div class="menu-item-desc">Arborio rice, porcini, chanterelle, truffle oil, aged parmesan</div>
+                    </div>
+                    <div class="menu-item-price">$34</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Duck Breast</div>
+                        <div class="menu-item-desc">Cherry glaze, sweet potato purée, sautéed greens, toasted pecans</div>
+                    </div>
+                    <div class="menu-item-price">$46</div>
+                </div>
+            </div>
+
+            
+            <div class="menu-panel" id="desserts">
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Chocolate Fondant</div>
+                        <div class="menu-item-desc">Warm dark chocolate cake, vanilla bean ice cream, gold leaf</div>
+                    </div>
+                    <div class="menu-item-price">$16</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Crème Brûlée</div>
+                        <div class="menu-item-desc">Madagascar vanilla custard, caramelized sugar, fresh berries</div>
+                    </div>
+                    <div class="menu-item-price">$14</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Tiramisu</div>
+                        <div class="menu-item-desc">Espresso-soaked ladyfingers, mascarpone cream, cocoa dusting</div>
+                    </div>
+                    <div class="menu-item-price">$15</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Passion Fruit Panna Cotta</div>
+                        <div class="menu-item-desc">Silky coconut panna cotta, tropical fruit coulis, mint</div>
+                    </div>
+                    <div class="menu-item-price">$14</div>
+                </div>
+            </div>
+
+            
+            <div class="menu-panel" id="cocktails">
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">The Morla Sunset</div>
+                        <div class="menu-item-desc">Mezcal, blood orange, agave, lime, chili salt rim</div>
+                    </div>
+                    <div class="menu-item-price">$18</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Golden Hour</div>
+                        <div class="menu-item-desc">Bourbon, honey syrup, lemon, Angostura bitters, edible gold</div>
+                    </div>
+                    <div class="menu-item-price">$17</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Garden Spritz</div>
+                        <div class="menu-item-desc">Gin, elderflower, cucumber, basil, prosecco, soda</div>
+                    </div>
+                    <div class="menu-item-price">$16</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Smoked Old Fashioned</div>
+                        <div class="menu-item-desc">Rye whiskey, maple syrup, aromatic bitters, applewood smoke</div>
+                    </div>
+                    <div class="menu-item-price">$19</div>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-info">
+                        <div class="menu-item-name">Lychee Martini</div>
+                        <div class="menu-item-desc">Vodka, lychee liqueur, fresh lychee, lime juice, rose water</div>
+                    </div>
+                    <div class="menu-item-price">$17</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="featured">
+        <div class="featured-grid">
+            <div class="featured-image-container reveal">
+                <img src="https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?w=800&q=80" alt="Featured Dish">
+                <div class="featured-badge">
+                    <span>Chef's</span>
+                    <span>Special</span>
+                </div>
+            </div>
+            <div class="featured-text reveal">
+                <p class="section-label" style="text-align:left;">Tonight's Highlight</p>
+                <h3>Pan-Seared Branzino</h3>
+                <p class="featured-sub">With Green Sauce & Citrus Garnish</p>
+                <p>
+                    Our signature Mediterranean sea bass, perfectly seared to achieve a crispy golden crust while maintaining its delicate, flaky interior. Served atop a vibrant herb-infused green sauce with sweet corn succotash and finished with a bright citrus garnish.
+                </p>
+                <div class="featured-price">$25</div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="gallery" id="gallery">
+        <p class="section-label reveal">Visual Journey</p>
+        <h2 class="section-title reveal">Gallery</h2>
+        <div class="section-divider reveal"></div>
+
+        <div class="gallery-grid reveal">
+            <div class="gallery-item">
+                <img src="watermelon.jpg" alt="Fine Dining">
+                <div class="gallery-overlay"><span>watermelon</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="fish.jpg" alt="Cocktail">
+                <div class="gallery-overlay"><span>fish</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="coctail.jpg" alt="Plated Dish">
+                <div class="gallery-overlay"><span>Cuisine</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="intrior.jpg" alt="Restaurant Interior">
+                <div class="gallery-overlay"><span>Interior</span></div>
+            </div>
+            <div class="gallery-item">
+                <img src="artery.jpg" alt="Food Art">
+                <div class="gallery-overlay"><span>Artistry</span></div>
+            </div>
+        </div>
+    </section>
+
+   
+    <section class="testimonials" id="testimonials">
+        <p class="section-label reveal">Guest Experiences</p>
+        <h2 class="section-title reveal">What They Say</h2>
+        <div class="section-divider reveal"></div>
+
+        <div class="testimonial-slider reveal">
+            <div class="testimonial active">
+                <p class="testimonial-quote">An extraordinary dining experience. The attention to detail in every dish was remarkable. MORLA has set a new standard for fine dining in the city.</p>
+                <p class="testimonial-author">— Alexandra M., Food Critic</p>
+            </div>
+            <div class="testimonial">
+                <p class="testimonial-quote">From the moment we walked in, we felt transported. The ambiance, the service, the food — everything was absolutely perfect. We'll be returning often.</p>
+                <p class="testimonial-author">— James & Sarah R.</p>
+            </div>
+            <div class="testimonial">
+                <p class="testimonial-quote">The pan-seared branzino was the best fish I've ever had. Paired with their signature cocktail, it was an unforgettable evening. Truly world-class.</p>
+                <p class="testimonial-author">— Michael T., Regular Guest</p>
+            </div>
+        </div>
+
+        <div class="testimonial-dots reveal">
+            <div class="dot active" onclick="showTestimonial(0)"></div>
+            <div class="dot" onclick="showTestimonial(1)"></div>
+            <div class="dot" onclick="showTestimonial(2)"></div>
+        </div>
+    </section>
+
+    
+    <section class="reservation" id="reservation">
+        <p class="section-label reveal">Join Us</p>
+        <h2 class="section-title reveal">Make a Reservation</h2>
+        <div class="section-divider reveal"></div>
+
+        <form class="reservation-form reveal" onsubmit="handleReservation(event)">
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your name" required>
+                </div>
+                <div class="form-group">
+                    <label>Email</label>
+                    <input type="email" placeholder="your@email.com" required>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Date</label>
+                    <input type="date" required>
+                </div>
+                <div class="form-group">
+                    <label>Time</label>
+                    <select required>
+                        <option value="">Select time</option>
+                        <option>5:00 PM</option>
+                        <option>5:30 PM</option>
+                        <option>6:00 PM</option>
+                        <option>6:30 PM</option>
+                        
+                        
+                    </select>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group">
+                    <label>Number of Guests</label>
+                    <select required>
+                        <option value="">Select guests</option>
+                        <option>1 Guest</option>
+                         <option>2 Guest</option>
+                          <option>3 Guest</option>
+                           <option>4 Guest</option>
+                       
+                        
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label>Phone</label>
+                    <input type="tel" placeholder="+1 (555) 000-0000">
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group full">
+                    <label>Special Requests</label>
+                    <textarea placeholder="Allergies, celebrations, seating preferences..."></textarea>
+                </div>
+            </div>
+            <button type="submit" class="submit-btn">Confirm Reservation</button>
+        </form>
+    </section>
+
+    
+    <section class="info" id="info">
+        <p class="section-label reveal">Find Us</p>
+        <h2 class="section-title reveal">Visit MORLA</h2>
+        <div class="section-divider reveal"></div>
+
+        <div class="info-grid reveal">
+            <div class="info-card">
+                <div class="info-icon">📍</div>
+                <h4>Location</h4>
+                <p>
+                    123 Gourmet Avenue<br>
+                    New York, NY 10012<br><br>
+                    <a href="#">Get Directions →</a>
+                </p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">🕐</div>
+                <h4>Hours</h4>
+                <p>
+                    Tuesday – Thursday: 5PM – 10PM<br>
+                    Friday – Saturday: 5PM – 11PM<br>
+                    Sunday: 5PM – 9PM<br>
+                    Monday: Closed
+                </p>
+            </div>
+            <div class="info-card">
+                <div class="info-icon">📞</div>
+                <h4>Contact</h4>
+                <p>
+                    <a href="tel:+12125551234">+1 (212) 555-1234</a><br><br>
+                    <a href="mailto:hello@morla.com">hello@morla.com</a><br><br>
+                    Private events inquiries welcome
+                </p>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer>
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="#" class="nav-logo">MORLA</a>
+                <p>A culinary destination where art meets flavor. Every visit is a journey through taste, texture, and tradition reimagined.</p>
+            </div>
+            <div class="footer-links">
+                <h5>Quick Links</h5>
+                <ul>
+                    <li><a href="#about">Our Story</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#reservation">Reservations</a></li>
+                    <li><a href="#info">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-social">
+                <h5>Follow Us</h5>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" title="Instagram">IG</a>
+                    <a href="#" class="social-icon" title="Facebook">FB</a>
+                    <a href="#" class="social-icon" title="Twitter">TW</a>
+                    <a href="#" class="social-icon" title="TripAdvisor">TA</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 MORLA Restaurant. All rights reserved. Crafted with passion.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
